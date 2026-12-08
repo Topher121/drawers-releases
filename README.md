@@ -16,12 +16,12 @@ Get the latest `PocketDrawersSetup` file from the [Releases](../../releases/late
 
 ## Windows will ask you to confirm
 
-Pocket Drawers is new and its installer is not yet signed with a publisher certificate, so Windows shows a blue "Windows protected your PC" box. Choose **More info**, then **Run anyway**.
+The installer is signed by Pocket Forge Studios Ltd (version 1.15.2 and later). Pocket Drawers is new, though, and Windows only fully trusts a new app once plenty of people have installed it, so it may still show a blue "Windows protected your PC" box. That is a caution about an unfamiliar file, not a report of anything wrong with it. If it appears, choose **More info**, then **Run anyway**.
 
 To check a download is exactly the file we published, compare its SHA-256 fingerprint with the one in the release notes:
 
 ```powershell
-Get-FileHash PocketDrawersSetup-1.14.0.exe
+Get-FileHash PocketDrawersSetup-1.15.6.exe
 ```
 
 ## Privacy
